@@ -1,0 +1,923 @@
+# Spanish (Spain) translation of GStore.
+# Copyright (C) 2026 GMETI
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: GStore 1.1.5\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: gstore\n"
+
+#: inc/settings.php
+msgid "\"All categories\" option"
+msgstr "Opción «todas las categorías»"
+
+#: inc/settings.php
+msgid "\"Back to top\" button"
+msgstr "Botón «volver arriba»"
+
+#: inc/settings.php
+msgid "%1$s to %2$s"
+msgstr "%1$s a %2$s"
+
+#: comments.php
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s comentario"
+msgstr[1] "%s comentarios"
+
+#: inc/settings.php
+msgid "& Orders"
+msgstr "y pedidos"
+
+#: inc/settings.php
+msgid "4 stars & up"
+msgstr "4 estrellas o más"
+
+#: inc/customizer.php
+msgid "Accent color (search bar, featured prices)"
+msgstr "Color de acento (buscador, precios destacados)"
+
+#: inc/template-tags.php
+msgid "Accepted payment methods"
+msgstr "Métodos de pago aceptados"
+
+#: inc/settings.php
+msgid "Account & Lists"
+msgstr "Cuenta y listas"
+
+#: inc/settings.php
+msgid "Account details"
+msgstr "Datos de la cuenta"
+
+#: inc/settings.php
+msgid "Account link"
+msgstr "Enlace de la cuenta"
+
+#: inc/settings.php
+msgid "Activate"
+msgstr "Activar"
+
+#: inc/settings.php
+msgid "Active"
+msgstr "Activo"
+
+#: inc/settings.php
+msgid "Active filter: in stock"
+msgstr "Etiqueta activa: disponibles"
+
+#: inc/settings.php
+msgid "Active filter: price"
+msgstr "Etiqueta activa: precio"
+
+#: inc/settings.php
+msgid "Active filter: price from"
+msgstr "Etiqueta activa: precio desde"
+
+#: inc/settings.php
+msgid "Active filter: rating"
+msgstr "Etiqueta activa: valoración"
+
+#: inc/settings.php
+msgid "Addresses"
+msgstr "Direcciones"
+
+#: inc/settings.php
+msgid "All"
+msgstr "Todas"
+
+#: inc/settings.php
+msgid "All categories"
+msgstr "Todas las categorías"
+
+#: inc/settings.php
+msgid "All products"
+msgstr "Todos los productos"
+
+#: inc/settings.php
+msgid "All rights reserved."
+msgstr "Todos los derechos reservados."
+
+#: inc/settings.php
+msgid "Appearance › Customize › GStore"
+msgstr "Apariencia › Personalizar › GStore"
+
+#: inc/settings.php
+msgid "Appearance › Menus"
+msgstr "Apariencia › Menús"
+
+#: inc/settings.php
+msgid "Attributes tab"
+msgstr "Pestaña de características"
+
+#: inc/settings.php
+msgid "Attributes that can be filtered (their names are changed in Products › Attributes)"
+msgstr "Características que se pueden filtrar (sus nombres se cambian en Productos › Atributos)"
+
+#: inc/settings.php
+msgid "Availability & deals"
+msgstr "Disponibilidad y ofertas"
+
+#: inc/settings.php
+msgid "Back to top"
+msgstr "Volver arriba"
+
+#: inc/settings.php
+msgid "Blog and archives: no content"
+msgstr "Blog y archivos: sin contenido"
+
+#: inc/woocommerce.php
+msgid "Breadcrumb"
+msgstr "Ruta de navegación"
+
+#: inc/settings.php
+msgid "Breadcrumb: home"
+msgstr "Ruta de navegación: inicio"
+
+#: inc/settings.php
+msgid "Button"
+msgstr "Botón"
+
+#: inc/customizer.php
+msgid "Buy button"
+msgstr "Botón de compra"
+
+#: inc/customizer.php
+msgid "Buy button (on hover)"
+msgstr "Botón de compra (al pasar el ratón)"
+
+#: inc/block-editor.php
+msgid "Card"
+msgstr "Tarjeta"
+
+#: inc/block-editor.php
+msgid "Card with a title, text and a button to the shop."
+msgstr "Tarjeta con título, texto y botón a la tienda."
+
+#: inc/header-parts.php inc/settings.php
+msgid "Cart"
+msgstr "Carrito"
+
+#: header.php inc/settings.php
+msgid "Categories"
+msgstr "Categorías"
+
+#: inc/settings.php
+msgid "Categories column title"
+msgstr "Título de la columna de categorías"
+
+#: inc/settings.php
+msgid "Category"
+msgstr "Categoría"
+
+#: inc/settings.php
+msgid "Category bar: \"All\" button"
+msgstr "Barra de categorías: botón «Todas»"
+
+#: inc/settings.php
+msgid "Category bar: \"More\" button"
+msgstr "Barra de categorías: botón «Más»"
+
+#: inc/settings.php
+msgid "Category bar: message on the right (empty = hidden)"
+msgstr "Barra de categorías: mensaje a la derecha (vacío = se oculta)"
+
+#: inc/settings.php
+msgid "Category:"
+msgstr "Categoría:"
+
+#: inc/settings.php
+msgid "Clear all filters"
+msgstr "Borrar todos los filtros"
+
+#: inc/settings.php
+msgid "Clear filters"
+msgstr "Borrar filtros"
+
+#: inc/header-parts.php
+msgid "Close"
+msgstr "Cerrar"
+
+#: woocommerce.php
+msgid "Close filters"
+msgstr "Cerrar filtros"
+
+#: inc/customizer.php
+msgid "Colors"
+msgstr "Colores"
+
+#: inc/settings.php
+msgid "Colors and footer logo: %1$s. Menus: %2$s. Site logo and icon: Appearance › Customize › Site Identity."
+msgstr "Colores y logo del pie: %1$s. Menús: %2$s. Logo e icono del sitio: Apariencia › Personalizar › Identidad del sitio."
+
+#: inc/settings.php
+msgid "Column 1 title (\"Footer: column 1\" menu)"
+msgstr "Título de la columna 1 (menú «Pie: columna 1»)"
+
+#: inc/settings.php
+msgid "Column 2 title (\"Footer: column 2\" menu)"
+msgstr "Título de la columna 2 (menú «Pie: columna 2»)"
+
+#: inc/settings.php
+msgid "Column 3 title (\"Footer: column 3\" menu)"
+msgstr "Título de la columna 3 (menú «Pie: columna 3»)"
+
+#: inc/settings.php
+msgid "Customer reviews"
+msgstr "Opinión media de clientes"
+
+#: inc/customizer.php
+msgid "Dark accent color"
+msgstr "Color de acento oscuro"
+
+#: inc/customizer.php
+msgid "Dark main color (on hover)"
+msgstr "Color principal oscuro (al pasar el ratón)"
+
+#: inc/settings.php
+msgid "Dashboard"
+msgstr "Resumen"
+
+#: inc/block-editor.php
+msgid "Deals of the week"
+msgstr "Ofertas de la semana"
+
+#: inc/settings.php
+msgid "Delivery area: large line (empty = hidden)"
+msgstr "Zona de entrega: línea grande (vacío = se oculta)"
+
+#: inc/settings.php
+msgid "Delivery area: link (optional)"
+msgstr "Zona de entrega: enlace (opcional)"
+
+#: inc/settings.php
+msgid "Delivery area: small line"
+msgstr "Zona de entrega: línea pequeña"
+
+#: inc/block-editor.php
+msgid "Discounts on selected products, for a limited time only."
+msgstr "Descuentos en productos seleccionados, solo por tiempo limitado."
+
+#: inc/admin-notice.php
+msgid "Don't show again"
+msgstr "No volver a mostrar"
+
+#: inc/admin-notice.php
+msgid "Edit the store texts"
+msgstr "Editar los textos de la tienda"
+
+#: inc/settings.php
+msgid "Email support"
+msgstr "Atención por correo"
+
+#: inc/settings.php
+msgid "Filter panel: title"
+msgstr "Panel de filtros: título"
+
+#: inc/settings.php
+msgid "Filter results"
+msgstr "Filtrar resultados"
+
+#: inc/settings.php woocommerce.php
+msgid "Filters"
+msgstr "Filtros"
+
+#: inc/settings.php
+msgid "Filters button (mobile)"
+msgstr "Botón de filtros (móvil)"
+
+#: inc/customizer.php
+msgid "Footer"
+msgstr "Pie de página"
+
+#: inc/settings.php
+msgid "Footer and contact"
+msgstr "Pie y contacto"
+
+#: inc/customizer.php
+msgid "Footer logo"
+msgstr "Logo del pie"
+
+#: functions.php
+msgid "Footer: column 1"
+msgstr "Pie: columna 1"
+
+#: functions.php
+msgid "Footer: column 2"
+msgstr "Pie: columna 2"
+
+#: functions.php
+msgid "Footer: column 3"
+msgstr "Pie: columna 3"
+
+#: inc/customizer.php
+msgid "GStore"
+msgstr "GStore"
+
+#: inc/settings.php
+msgid "GStore · Theme developed by GMETI."
+msgstr "GStore · Tema desarrollado por GMETI."
+
+#: inc/settings.php
+msgid "Get to know us"
+msgstr "Conócenos"
+
+#: inc/settings.php
+msgid "Go"
+msgstr "Ir"
+
+#: inc/settings.php
+msgid "Go to the shop"
+msgstr "Ir a la tienda"
+
+#: inc/settings.php
+msgid "Greeting when signed in (goes before the name)"
+msgstr "Saludo con sesión (va delante del nombre)"
+
+#: inc/settings.php
+msgid "Greeting when signed out"
+msgstr "Saludo sin sesión"
+
+#: inc/customizer.php
+msgid "Header and footer background"
+msgstr "Fondo de la cabecera y del pie"
+
+#: inc/settings.php
+msgid "Header and side menu"
+msgstr "Cabecera y menú lateral"
+
+#: inc/settings.php
+msgid "Hello,"
+msgstr "Hola,"
+
+#: inc/settings.php
+msgid "Hello, sign in"
+msgstr "Hola, identifícate"
+
+#: inc/settings.php
+msgid "Help & Settings"
+msgstr "Ayuda y configuración"
+
+#: inc/settings.php
+msgid "Here you change the theme's fixed texts. Leave a field empty to hide that element. If you use TranslatePress, translate the rest with \"Translate Page\"; the \"Second language\" section is for what TranslatePress can't translate."
+msgstr "Aquí cambias los textos fijos del tema. Deja un campo vacío para ocultar ese elemento. Si usas TranslatePress, traduce el resto con «Traducir página»; la sección «Segundo idioma» es para lo que TranslatePress no puede traducir."
+
+#: inc/settings.php
+msgid "Highest range (%s = amount)"
+msgstr "Tramo superior (%s = importe)"
+
+#: inc/settings.php
+msgid "Home"
+msgstr "Inicio"
+
+#: inc/settings.php
+msgid "If you need this product, write to us at"
+msgstr "Si necesitas este producto, escríbenos a"
+
+#: inc/settings.php
+msgid "In stock"
+msgstr "Disponibles"
+
+#: inc/settings.php
+msgid "In stock only"
+msgstr "Solo disponibles"
+
+#: inc/settings.php
+msgid "In-stock products only"
+msgstr "Solo productos disponibles"
+
+#: inc/settings.php
+msgid "Install"
+msgstr "Instalar"
+
+#: inc/settings.php
+msgid "It adds the live search, the shop filters with their counts and the home page blocks. The theme works without it."
+msgstr "Añade la búsqueda en vivo, los filtros de la tienda con sus cantidades y los bloques de la portada. El tema funciona sin él."
+
+#: inc/template-tags.php
+msgid "Language"
+msgstr "Idioma"
+
+#: inc/settings.php
+msgid "Learn more"
+msgstr "Más información"
+
+#: inc/settings.php
+msgid "Legal information"
+msgstr "Información legal"
+
+#: inc/settings.php
+msgid "Let us help you"
+msgstr "Te ayudamos"
+
+#: inc/customizer.php
+msgid "Light accent color (messages on dark background)"
+msgstr "Color de acento claro (mensajes sobre fondo oscuro)"
+
+#: inc/customizer.php
+msgid "Light main color"
+msgstr "Color principal claro"
+
+#: inc/customizer.php
+msgid "Light version of the logo, for the dark footer background. If empty, the site logo is used."
+msgstr "Versión clara del logo, para el fondo oscuro del pie. Si no hay, se usa el logo del sitio."
+
+#: inc/settings.php
+msgid "Live search: category label"
+msgstr "Búsqueda en vivo: etiqueta de categoría"
+
+#: inc/settings.php
+msgid "Live search: no results"
+msgstr "Búsqueda en vivo: sin resultados"
+
+#: inc/settings.php
+msgid "Live search: see all"
+msgstr "Búsqueda en vivo: ver todos"
+
+#: inc/settings.php
+msgid "Lowest range (%s = amount)"
+msgstr "Tramo inferior (%s = importe)"
+
+#: inc/customizer.php
+msgid "Main color (links, secondary buttons)"
+msgstr "Color principal (enlaces, botones secundarios)"
+
+#: inc/settings.php
+msgid "Max"
+msgstr "Máx"
+
+#: inc/settings.php
+msgid "Maximum price (field)"
+msgstr "Precio máximo (campo)"
+
+#: inc/header-parts.php
+msgid "Menu"
+msgstr "Menú"
+
+#: inc/settings.php
+msgid "Middle range (%1$s and %2$s = amounts)"
+msgstr "Tramo intermedio (%1$s y %2$s = importes)"
+
+#: inc/settings.php
+msgid "Min"
+msgstr "Mín"
+
+#: inc/settings.php
+msgid "Minimum price (field)"
+msgstr "Precio mínimo (campo)"
+
+#: inc/settings.php
+msgid "More"
+msgstr "Más"
+
+#: inc/settings.php
+msgid "My account"
+msgstr "Mi cuenta"
+
+#: inc/settings.php
+msgid "My orders"
+msgstr "Mis pedidos"
+
+#: functions.php
+msgid "Navigation bar"
+msgstr "Barra de navegación"
+
+#: inc/settings.php
+msgid "No price: notice title"
+msgstr "Sin precio: título del aviso"
+
+#: inc/settings.php
+msgid "No price: text after the email"
+msgstr "Sin precio: texto después del correo"
+
+#: inc/settings.php
+msgid "No price: text before the email"
+msgstr "Sin precio: texto antes del correo"
+
+#: inc/settings.php
+msgid "No results: how many products to suggest (0 = none)"
+msgstr "Sin resultados: cuántos productos sugerir (0 = ninguno)"
+
+#: inc/settings.php
+msgid "No results: suggestions title"
+msgstr "Sin resultados: título de sugerencias"
+
+#: inc/settings.php
+msgid "Notice above the footer (empty = hidden)"
+msgstr "Aviso sobre el pie (vacío = se oculta)"
+
+#: inc/settings.php
+msgid "Notice: \"Learn more\" link (optional)"
+msgstr "Aviso: enlace «Más información» (opcional)"
+
+#: inc/settings.php
+msgid "Notice: link text"
+msgstr "Aviso: texto del enlace"
+
+#: inc/block-editor.php
+msgid "Offer banner"
+msgstr "Banner de oferta"
+
+#: inc/settings.php
+msgid "On sale"
+msgstr "En oferta"
+
+#: inc/header-parts.php
+msgid "Open menu"
+msgstr "Abrir menú"
+
+#: inc/settings.php
+msgid "Orders"
+msgstr "Pedidos"
+
+#: inc/settings.php
+msgid "Orders link: large line"
+msgstr "Enlace de pedidos: línea grande"
+
+#: inc/settings.php
+msgid "Orders link: small line"
+msgstr "Enlace de pedidos: línea pequeña"
+
+#: inc/settings.php
+msgid "Over %s"
+msgstr "Más de %s"
+
+#: inc/customizer.php
+msgid "Page background"
+msgstr "Fondo de la página"
+
+#: inc/settings.php
+msgid "Page not found (404)"
+msgstr "Página no encontrada (404)"
+
+#: inc/settings.php
+msgid "Payment icons shown (none = not shown)"
+msgstr "Iconos de pago que se muestran (ninguno = no se muestran)"
+
+#: inc/settings.php
+msgid "Payment methods"
+msgstr "Métodos de pago"
+
+#: inc/settings.php
+msgid "Perk 1: text"
+msgstr "Ventaja 1: texto"
+
+#: inc/settings.php
+msgid "Perk 1: title"
+msgstr "Ventaja 1: título"
+
+#: inc/settings.php
+msgid "Perk 2: text"
+msgstr "Ventaja 2: texto"
+
+#: inc/settings.php
+msgid "Perk 2: title"
+msgstr "Ventaja 2: título"
+
+#: inc/settings.php
+msgid "Perk 3: text"
+msgstr "Ventaja 3: texto"
+
+#: inc/settings.php
+msgid "Perk 3: title"
+msgstr "Ventaja 3: título"
+
+#: inc/block-editor.php
+msgid "Pill"
+msgstr "Píldora"
+
+#: inc/settings.php
+msgid "Placeholder on mobile"
+msgstr "Texto de ayuda en el móvil"
+
+#: inc/settings.php
+msgid "Price"
+msgstr "Precio"
+
+#: inc/settings.php
+msgid "Price available soon."
+msgstr "Precio disponible próximamente."
+
+#: inc/settings.php
+msgid "Price button"
+msgstr "Botón de precio"
+
+#: inc/settings.php
+msgid "Price from"
+msgstr "Precio desde"
+
+#: inc/settings.php
+msgid "Price ranges (amounts separated by commas)"
+msgstr "Tramos de precio (importes separados por comas)"
+
+#: inc/settings.php
+msgid "Price:"
+msgstr "Precio:"
+
+#: inc/settings.php
+msgid "Product card: delivery line (empty = hidden)"
+msgstr "Tarjeta de producto: línea de entrega (vacío = se oculta)"
+
+#: inc/settings.php
+msgid "Product page"
+msgstr "Ficha de producto"
+
+#: inc/settings.php
+msgid "Products you may like"
+msgstr "Productos que te pueden interesar"
+
+#: inc/settings.php
+msgid "Rating option"
+msgstr "Opción de valoración"
+
+#: inc/settings.php
+msgid "Recommended plugin"
+msgstr "Plugin recomendado"
+
+#: inc/settings.php
+msgid "Results for"
+msgstr "Resultados para"
+
+#: inc/settings.php
+msgid "Returns"
+msgstr "Devoluciones"
+
+#: inc/settings.php
+msgid "Rights (goes after \"© year Site name.\")"
+msgstr "Derechos (va detrás de «© año Nombre del sitio.»)"
+
+#: inc/settings.php
+msgid "Sale"
+msgstr "Oferta"
+
+#: inc/settings.php
+msgid "Sale badge"
+msgstr "Etiqueta de oferta"
+
+#: inc/settings.php
+msgid "Save texts"
+msgstr "Guardar textos"
+
+#: searchform.php
+msgid "Search"
+msgstr "Buscar"
+
+#: inc/settings.php
+msgid "Search bar"
+msgstr "Buscador"
+
+#: inc/settings.php
+msgid "Search bar placeholder"
+msgstr "Texto de ayuda del buscador"
+
+#: inc/settings.php
+msgid "Search bar placeholder on mobile"
+msgstr "Texto de ayuda del buscador en el móvil"
+
+#: searchform.php
+msgid "Search in"
+msgstr "Buscar en"
+
+#: searchform.php
+msgid "Search products"
+msgstr "Buscar productos"
+
+#: inc/settings.php
+msgid "Search products, brands and more…"
+msgstr "Busca productos, marcas y más…"
+
+#: inc/settings.php
+msgid "Search results title"
+msgstr "Título de resultados de búsqueda"
+
+#: inc/settings.php
+msgid "Search…"
+msgstr "Buscar…"
+
+#: inc/settings.php
+msgid "Second language (TranslatePress only: what can't be translated with \"Translate Page\")"
+msgstr "Segundo idioma (solo con TranslatePress: lo que no se puede traducir con «Traducir página»)"
+
+#: inc/settings.php
+msgid "See all results"
+msgstr "Ver todos los resultados"
+
+#: inc/block-editor.php
+msgid "See deals"
+msgstr "Ver ofertas"
+
+#: inc/settings.php
+msgid "See the whole shop"
+msgstr "Ver toda la tienda"
+
+#: inc/block-editor.php inc/settings.php
+msgid "Shop"
+msgstr "Tienda"
+
+#: inc/settings.php
+msgid "Shop by category"
+msgstr "Comprar por categoría"
+
+#: inc/settings.php
+msgid "Shop filters"
+msgstr "Filtros de la tienda"
+
+#: inc/settings.php
+msgid "Shop title"
+msgstr "Título de la tienda"
+
+#: functions.php
+msgid "Shop: extra filters"
+msgstr "Tienda: filtros extra"
+
+#: functions.php
+msgid "Side menu – Help"
+msgstr "Menú lateral – Ayuda"
+
+#: inc/settings.php
+msgid "Side menu: categories title"
+msgstr "Menú lateral: título de categorías"
+
+#: inc/settings.php
+msgid "Side menu: help title (links are edited in Appearance › Menus › \"Side menu – Help\")"
+msgstr "Menú lateral: título de ayuda (los enlaces se editan en Apariencia › Menús › «Menú lateral – Ayuda»)"
+
+#: inc/settings.php
+msgid "Side menu: link to the whole shop"
+msgstr "Menú lateral: enlace a toda la tienda"
+
+#: inc/settings.php
+msgid "Side menu: sign out"
+msgstr "Menú lateral: cerrar sesión"
+
+#: inc/settings.php
+msgid "Sign out"
+msgstr "Cerrar sesión"
+
+#: header.php
+msgid "Skip to content"
+msgstr "Saltar al contenido"
+
+#: inc/settings.php
+msgid "Sorry, we couldn't find this page"
+msgstr "Lo sentimos, no encontramos esta página"
+
+#: inc/settings.php
+msgid "Specifications"
+msgstr "Características"
+
+#: inc/settings.php
+msgid "Store contact email (empty = not shown)"
+msgstr "Correo de contacto de la tienda (vacío = no se muestra)"
+
+#: inc/settings.php
+msgid "Store texts"
+msgstr "Textos de la tienda"
+
+#: singular.php
+msgid "Tags: "
+msgstr "Etiquetas: "
+
+#: inc/settings.php
+msgid "Text"
+msgstr "Texto"
+
+#: inc/settings.php
+msgid "Text next to the footer logo"
+msgstr "Texto junto al logo del pie"
+
+#: inc/settings.php
+msgid "The link may have changed. Search for what you need or go back to the shop."
+msgstr "Puede que el enlace haya cambiado. Busca lo que necesitas o vuelve a la tienda."
+
+#: inc/customizer.php
+msgid "Theme developed by GMETI. Texts are edited in Appearance › Store texts."
+msgstr "Tema desarrollado por GMETI. Los textos se editan en Apariencia › Textos de la tienda."
+
+#: inc/settings.php
+msgid "There are no attributes yet. Create them in Products › Attributes."
+msgstr "Aún no hay atributos. Créalos en Productos › Atributos."
+
+#: inc/settings.php
+msgid "There is nothing to show."
+msgstr "No hay contenido para mostrar."
+
+#: inc/settings.php
+msgid "Title"
+msgstr "Título"
+
+#: inc/settings.php
+msgid "Title: availability"
+msgstr "Título: disponibilidad"
+
+#: inc/settings.php
+msgid "Title: category"
+msgstr "Título: categoría"
+
+#: inc/settings.php
+msgid "Title: price"
+msgstr "Título: precio"
+
+#: inc/settings.php
+msgid "Title: rating"
+msgstr "Título: valoración"
+
+#: inc/admin-notice.php
+msgid "To get the most out of the theme, install or activate:"
+msgstr "Para aprovechar todo el tema instala o activa:"
+
+#: inc/settings.php
+msgid "Trust strip 1: text"
+msgstr "Franja de confianza 1: texto"
+
+#: inc/settings.php
+msgid "Trust strip 1: title"
+msgstr "Franja de confianza 1: título"
+
+#: inc/settings.php
+msgid "Trust strip 2: text"
+msgstr "Franja de confianza 2: texto"
+
+#: inc/settings.php
+msgid "Trust strip 2: title"
+msgstr "Franja de confianza 2: título"
+
+#: inc/settings.php
+msgid "Trust strip 3: text"
+msgstr "Franja de confianza 3: texto"
+
+#: inc/settings.php
+msgid "Trust strip 3: title"
+msgstr "Franja de confianza 3: título"
+
+#: inc/settings.php
+msgid "Trust strip 4: title (the text is the email)"
+msgstr "Franja de confianza 4: título (el texto es el correo)"
+
+#: inc/settings.php
+msgid "Under %s"
+msgstr "Menos de %s"
+
+#: inc/settings.php
+msgid "View on WordPress.org"
+msgstr "Ver en WordPress.org"
+
+#: inc/settings.php
+msgid "We couldn't find any products for that search."
+msgstr "No encontramos productos con esa búsqueda."
+
+#: inc/settings.php
+msgid "We deliver to"
+msgstr "Enviamos a"
+
+#: functions.php
+msgid "Widgets shown below the shop filters."
+msgstr "Widgets que aparecen debajo de los filtros de la tienda."
+
+#: inc/settings.php
+msgid "Wishlist (YITH): already added"
+msgstr "Lista de deseos (YITH): ya está"
+
+#: inc/settings.php
+msgid "Wishlist (YITH): save"
+msgstr "Lista de deseos (YITH): guardar"
+
+#: inc/settings.php
+msgid "Wishlist (YITH): saved"
+msgstr "Lista de deseos (YITH): guardado"
+
+#: inc/settings.php
+msgid "Wishlist (YITH): title"
+msgstr "Lista de deseos (YITH): título"
+
+#: inc/settings.php
+msgid "Wishlist (YITH): view list"
+msgstr "Lista de deseos (YITH): ver lista"
+
+#: inc/settings.php
+msgid "and we'll let you know."
+msgstr "y te informamos."
+
+#: inc/admin-notice.php
+msgid "optional"
+msgstr "opcional"
+
+#: inc/admin-notice.php
+msgid "recommended: live search, shop filters and home page blocks"
+msgstr "recomendado: búsqueda en vivo, filtros de la tienda y bloques de la portada"
+
+#: inc/admin-notice.php
+msgid "required"
+msgstr "necesario"
+
+#: inc/settings.php
+msgctxt "search scope"
+msgid "All"
+msgstr "Todo"
+
+#: inc/settings.php
+msgid "★★★★ & up"
+msgstr "★★★★ y más"

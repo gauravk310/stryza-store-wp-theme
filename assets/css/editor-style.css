@@ -1,0 +1,9 @@
+/* Estilos del editor de bloques: misma letra y colores que la web */
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+FEFF; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin-ext.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02AF, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #333b45; background: #fff; }
+a { color: #0b74c8; }
+h1, h2, h3, h4 { color: #0f1111; line-height: 1.25; }
+.wp-block-button__link { background: #0a4c9a; color: #fff; }
+.is-style-gstore-pill .wp-block-button__link { border-radius: 999px; }
+.wp-block-group.is-style-gstore-card { background: #fff; border: 1px solid #dde3ea; border-radius: 12px; padding: clamp(20px, 3vw, 32px); box-shadow: 0 1px 3px rgba(15, 17, 17, .08); }

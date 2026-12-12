@@ -1,0 +1,966 @@
+# Copyright (C) 2026 GMETI
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: GStore 1.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: gstore\n"
+
+#: inc/settings.php
+msgid "\"All categories\" option"
+msgstr ""
+
+#: inc/settings.php
+msgid "\"Back to top\" button"
+msgstr ""
+
+#: inc/settings.php
+msgid "%1$s to %2$s"
+msgstr ""
+
+#: comments.php
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/settings.php
+msgid "& Orders"
+msgstr ""
+
+#: inc/settings.php
+msgid "4 stars & up"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Accent color (search bar, featured prices)"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "Accepted payment methods"
+msgstr ""
+
+#: inc/settings.php
+msgid "Account & Lists"
+msgstr ""
+
+#: inc/settings.php
+msgid "Account details"
+msgstr ""
+
+#: inc/settings.php
+msgid "Account link"
+msgstr ""
+
+#: inc/settings.php
+msgid "Activate"
+msgstr ""
+
+#: inc/settings.php
+msgid "Active"
+msgstr ""
+
+#: inc/settings.php
+msgid "Active filter: in stock"
+msgstr ""
+
+#: inc/settings.php
+msgid "Active filter: price"
+msgstr ""
+
+#: inc/settings.php
+msgid "Active filter: price from"
+msgstr ""
+
+#: inc/settings.php
+msgid "Active filter: rating"
+msgstr ""
+
+#: inc/settings.php
+msgid "Addresses"
+msgstr ""
+
+#: inc/settings.php
+msgid "All"
+msgstr ""
+
+#: inc/settings.php
+msgid "All categories"
+msgstr ""
+
+#: inc/settings.php
+msgid "All products"
+msgstr ""
+
+#: inc/settings.php
+msgid "All rights reserved."
+msgstr ""
+
+#: inc/settings.php
+msgid "Appearance › Customize › GStore"
+msgstr ""
+
+#: inc/settings.php
+msgid "Appearance › Menus"
+msgstr ""
+
+#: inc/settings.php
+msgid "Attributes tab"
+msgstr ""
+
+#: inc/settings.php
+msgid "Attributes that can be filtered (their names are changed in Products › Attributes)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Availability & deals"
+msgstr ""
+
+#: inc/settings.php
+msgid "Back to top"
+msgstr ""
+
+#: inc/settings.php
+msgid "Blog and archives: no content"
+msgstr ""
+
+#: inc/woocommerce.php
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/settings.php
+msgid "Breadcrumb: home"
+msgstr ""
+
+#: inc/settings.php
+msgid "Button"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Buy button"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Buy button (on hover)"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "Card"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "Card with a title, text and a button to the shop."
+msgstr ""
+
+#: inc/header-parts.php inc/settings.php
+msgid "Cart"
+msgstr ""
+
+#: header.php inc/settings.php
+msgid "Categories"
+msgstr ""
+
+#: inc/settings.php
+msgid "Categories column title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Category"
+msgstr ""
+
+#: inc/settings.php
+msgid "Category bar: \"All\" button"
+msgstr ""
+
+#: inc/settings.php
+msgid "Category bar: \"More\" button"
+msgstr ""
+
+#: inc/settings.php
+msgid "Category bar: message on the right (empty = hidden)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Category:"
+msgstr ""
+
+#: inc/settings.php
+msgid "Clear all filters"
+msgstr ""
+
+#: inc/settings.php
+msgid "Clear filters"
+msgstr ""
+
+#: inc/header-parts.php
+msgid "Close"
+msgstr ""
+
+#: woocommerce.php
+msgid "Close filters"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Colors"
+msgstr ""
+
+#: inc/settings.php
+msgid "Colors and footer logo: %1$s. Menus: %2$s. Site logo and icon: Appearance › Customize › Site Identity."
+msgstr ""
+
+#: inc/settings.php
+msgid "Column 1 title (\"Footer: column 1\" menu)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Column 2 title (\"Footer: column 2\" menu)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Column 3 title (\"Footer: column 3\" menu)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Customer reviews"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Dark accent color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Dark main color (on hover)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Dashboard"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "Deals of the week"
+msgstr ""
+
+#: inc/settings.php
+msgid "Delivery area: large line (empty = hidden)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Delivery area: link (optional)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Delivery area: small line"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "Discounts on selected products, for a limited time only."
+msgstr ""
+
+#: inc/admin-notice.php
+msgid "Don't show again"
+msgstr ""
+
+#: inc/admin-notice.php
+msgid "Edit the store texts"
+msgstr ""
+
+#: inc/settings.php
+msgid "Email support"
+msgstr ""
+
+#: inc/settings.php
+msgid "Filter panel: title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Filter results"
+msgstr ""
+
+#: inc/settings.php woocommerce.php
+msgid "Filters"
+msgstr ""
+
+#: inc/settings.php
+msgid "Filters button (mobile)"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Footer"
+msgstr ""
+
+#: inc/settings.php
+msgid "Footer and contact"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Footer logo"
+msgstr ""
+
+#: functions.php
+msgid "Footer: column 1"
+msgstr ""
+
+#: functions.php
+msgid "Footer: column 2"
+msgstr ""
+
+#: functions.php
+msgid "Footer: column 3"
+msgstr ""
+
+#: inc/customizer.php
+msgid "GStore"
+msgstr ""
+
+#: inc/settings.php
+msgid "GStore · Theme developed by GMETI."
+msgstr ""
+
+#: inc/settings.php
+msgid "Get to know us"
+msgstr ""
+
+#: inc/settings.php
+msgid "Go"
+msgstr ""
+
+#: inc/settings.php
+msgid "Go to the shop"
+msgstr ""
+
+#: inc/settings.php
+msgid "Greeting when signed in (goes before the name)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Greeting when signed out"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Header and footer background"
+msgstr ""
+
+#: inc/settings.php
+msgid "Header and side menu"
+msgstr ""
+
+#: inc/settings.php
+msgid "Hello,"
+msgstr ""
+
+#: inc/settings.php
+msgid "Hello, sign in"
+msgstr ""
+
+#: inc/settings.php
+msgid "Help & Settings"
+msgstr ""
+
+#: inc/settings.php
+msgid "Here you change the theme's fixed texts. Leave a field empty to hide that element. If you use TranslatePress, translate the rest with \"Translate Page\"; the \"Second language\" section is for what TranslatePress can't translate."
+msgstr ""
+
+#: inc/settings.php
+msgid "Highest range (%s = amount)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Home"
+msgstr ""
+
+#: inc/settings.php
+msgid "If you need this product, write to us at"
+msgstr ""
+
+#: inc/settings.php
+msgid "In stock"
+msgstr ""
+
+#: inc/settings.php
+msgid "In stock only"
+msgstr ""
+
+#: inc/settings.php
+msgid "In-stock products only"
+msgstr ""
+
+#: inc/settings.php
+msgid "Install"
+msgstr ""
+
+#: inc/settings.php
+msgid "It adds the live search, the shop filters with their counts and the home page blocks. The theme works without it."
+msgstr ""
+
+#: inc/template-tags.php
+msgid "Language"
+msgstr ""
+
+#: inc/settings.php
+msgid "Learn more"
+msgstr ""
+
+#: inc/settings.php
+msgid "Legal information"
+msgstr ""
+
+#: inc/settings.php
+msgid "Let us help you"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Light accent color (messages on dark background)"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Light main color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Light version of the logo, for the dark footer background. If empty, the site logo is used."
+msgstr ""
+
+#: inc/settings.php
+msgid "Live search: category label"
+msgstr ""
+
+#: inc/settings.php
+msgid "Live search: no results"
+msgstr ""
+
+#: inc/settings.php
+msgid "Live search: see all"
+msgstr ""
+
+#: inc/settings.php
+msgid "Lowest range (%s = amount)"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Main color (links, secondary buttons)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Max"
+msgstr ""
+
+#: inc/settings.php
+msgid "Maximum price (field)"
+msgstr ""
+
+#: inc/header-parts.php
+msgid "Menu"
+msgstr ""
+
+#: inc/settings.php
+msgid "Middle range (%1$s and %2$s = amounts)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Min"
+msgstr ""
+
+#: inc/settings.php
+msgid "Minimum price (field)"
+msgstr ""
+
+#: inc/settings.php
+msgid "More"
+msgstr ""
+
+#: inc/settings.php
+msgid "My account"
+msgstr ""
+
+#: inc/settings.php
+msgid "My orders"
+msgstr ""
+
+#: functions.php
+msgid "Navigation bar"
+msgstr ""
+
+#: inc/settings.php
+msgid "No price: notice title"
+msgstr ""
+
+#: inc/settings.php
+msgid "No price: text after the email"
+msgstr ""
+
+#: inc/settings.php
+msgid "No price: text before the email"
+msgstr ""
+
+#: inc/settings.php
+msgid "No results: how many products to suggest (0 = none)"
+msgstr ""
+
+#: inc/settings.php
+msgid "No results: suggestions title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Notice above the footer (empty = hidden)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Notice: \"Learn more\" link (optional)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Notice: link text"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "Offer banner"
+msgstr ""
+
+#: inc/settings.php
+msgid "On sale"
+msgstr ""
+
+#: inc/header-parts.php
+msgid "Open menu"
+msgstr ""
+
+#: inc/settings.php
+msgid "Orders"
+msgstr ""
+
+#: inc/settings.php
+msgid "Orders link: large line"
+msgstr ""
+
+#: inc/settings.php
+msgid "Orders link: small line"
+msgstr ""
+
+#: inc/settings.php
+msgid "Over %s"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Page background"
+msgstr ""
+
+#: inc/settings.php
+msgid "Page not found (404)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Payment icons shown (none = not shown)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Payment methods"
+msgstr ""
+
+#: inc/settings.php
+msgid "Perk 1: text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Perk 1: title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Perk 2: text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Perk 2: title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Perk 3: text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Perk 3: title"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "Pill"
+msgstr ""
+
+#: inc/settings.php
+msgid "Placeholder on mobile"
+msgstr ""
+
+#: inc/settings.php
+msgid "Price"
+msgstr ""
+
+#: inc/settings.php
+msgid "Price available soon."
+msgstr ""
+
+#: inc/settings.php
+msgid "Price button"
+msgstr ""
+
+#: inc/settings.php
+msgid "Price from"
+msgstr ""
+
+#: inc/settings.php
+msgid "Price ranges (amounts separated by commas)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Price:"
+msgstr ""
+
+#: inc/settings.php
+msgid "Product card: delivery line (empty = hidden)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Product page"
+msgstr ""
+
+#: inc/settings.php
+msgid "Products you may like"
+msgstr ""
+
+#: inc/settings.php
+msgid "Rating option"
+msgstr ""
+
+#: inc/settings.php
+msgid "Recommended plugin"
+msgstr ""
+
+#: inc/settings.php
+msgid "Results for"
+msgstr ""
+
+#: inc/settings.php
+msgid "Returns"
+msgstr ""
+
+#: inc/settings.php
+msgid "Rights (goes after \"© year Site name.\")"
+msgstr ""
+
+#: inc/settings.php
+msgid "Sale"
+msgstr ""
+
+#: inc/settings.php
+msgid "Sale badge"
+msgstr ""
+
+#: inc/settings.php
+msgid "Save texts"
+msgstr ""
+
+#: searchform.php
+msgid "Search"
+msgstr ""
+
+#: inc/settings.php
+msgid "Search bar"
+msgstr ""
+
+#: inc/settings.php
+msgid "Search bar placeholder"
+msgstr ""
+
+#: inc/settings.php
+msgid "Search bar placeholder on mobile"
+msgstr ""
+
+#: searchform.php
+msgid "Search in"
+msgstr ""
+
+#: searchform.php
+msgid "Search products"
+msgstr ""
+
+#: inc/settings.php
+msgid "Search products, brands and more…"
+msgstr ""
+
+#: inc/settings.php
+msgid "Search results title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Search…"
+msgstr ""
+
+#: inc/settings.php
+msgid "Second language (TranslatePress only: what can't be translated with \"Translate Page\")"
+msgstr ""
+
+#: inc/settings.php
+msgid "See all results"
+msgstr ""
+
+#: inc/block-editor.php
+msgid "See deals"
+msgstr ""
+
+#: inc/settings.php
+msgid "See the whole shop"
+msgstr ""
+
+#: inc/block-editor.php inc/settings.php
+msgid "Shop"
+msgstr ""
+
+#: inc/settings.php
+msgid "Shop by category"
+msgstr ""
+
+#: inc/settings.php
+msgid "Shop filters"
+msgstr ""
+
+#: inc/settings.php
+msgid "Shop title"
+msgstr ""
+
+#: functions.php
+msgid "Shop: extra filters"
+msgstr ""
+
+#: functions.php
+msgid "Side menu – Help"
+msgstr ""
+
+#: inc/settings.php
+msgid "Side menu: categories title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Side menu: help title (links are edited in Appearance › Menus › \"Side menu – Help\")"
+msgstr ""
+
+#: inc/settings.php
+msgid "Side menu: link to the whole shop"
+msgstr ""
+
+#: inc/settings.php
+msgid "Side menu: sign out"
+msgstr ""
+
+#: inc/settings.php
+msgid "Sign out"
+msgstr ""
+
+#: header.php
+msgid "Skip to content"
+msgstr ""
+
+#: inc/settings.php
+msgid "Sorry, we couldn't find this page"
+msgstr ""
+
+#: inc/settings.php
+msgid "Specifications"
+msgstr ""
+
+#: inc/settings.php
+msgid "Store contact email (empty = not shown)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Store texts"
+msgstr ""
+
+#: singular.php
+msgid "Tags: "
+msgstr ""
+
+#: inc/settings.php
+msgid "Text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Text next to the footer logo"
+msgstr ""
+
+#: inc/settings.php
+msgid "The link may have changed. Search for what you need or go back to the shop."
+msgstr ""
+
+#: inc/customizer.php
+msgid "Theme developed by GMETI. Texts are edited in Appearance › Store texts."
+msgstr ""
+
+#: inc/settings.php
+msgid "There are no attributes yet. Create them in Products › Attributes."
+msgstr ""
+
+#: inc/settings.php
+msgid "There is nothing to show."
+msgstr ""
+
+#: inc/settings.php
+msgid "Title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Title: availability"
+msgstr ""
+
+#: inc/settings.php
+msgid "Title: category"
+msgstr ""
+
+#: inc/settings.php
+msgid "Title: price"
+msgstr ""
+
+#: inc/settings.php
+msgid "Title: rating"
+msgstr ""
+
+#: inc/admin-notice.php
+msgid "To get the most out of the theme, install or activate:"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 1: text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 1: title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 2: text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 2: title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 3: text"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 3: title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Trust strip 4: title (the text is the email)"
+msgstr ""
+
+#: inc/settings.php
+msgid "Under %s"
+msgstr ""
+
+#: inc/settings.php
+msgid "View on WordPress.org"
+msgstr ""
+
+#: inc/settings.php
+msgid "We couldn't find any products for that search."
+msgstr ""
+
+#: inc/settings.php
+msgid "We deliver to"
+msgstr ""
+
+#: functions.php
+msgid "Widgets shown below the shop filters."
+msgstr ""
+
+#: inc/settings.php
+msgid "Wishlist (YITH): already added"
+msgstr ""
+
+#: inc/settings.php
+msgid "Wishlist (YITH): save"
+msgstr ""
+
+#: inc/settings.php
+msgid "Wishlist (YITH): saved"
+msgstr ""
+
+#: inc/settings.php
+msgid "Wishlist (YITH): title"
+msgstr ""
+
+#: inc/settings.php
+msgid "Wishlist (YITH): view list"
+msgstr ""
+
+#: inc/settings.php
+msgid "and we'll let you know."
+msgstr ""
+
+#: inc/admin-notice.php
+msgid "optional"
+msgstr ""
+
+#: inc/admin-notice.php
+msgid "recommended: live search, shop filters and home page blocks"
+msgstr ""
+
+#: inc/admin-notice.php
+msgid "required"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "search scope"
+msgid "All"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "Already in your list"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "Category:"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "My wish list"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "No products match your search."
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "Save"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "Saved"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "Search…"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "See all results for"
+msgstr ""
+
+#: inc/settings.php
+msgctxt "second language default"
+msgid "View list"
+msgstr ""
+
+#: inc/settings.php
+msgid "★★★★ & up"
+msgstr ""
